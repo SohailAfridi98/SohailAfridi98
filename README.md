@@ -1,16 +1,55 @@
-## Hi there 👋
+<!-- Professional GitHub Profile README for Sohail Afridi -->
 
-<!--
-**SohailAfridi98/SohailAfridi98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">👋 Hi, I'm <span style="color:#00BFFF;">Sohail Afridi</span></h1>
 
-Here are some ideas to get you started:
+<h3 align="center">🚀 Data Scientist | 🤖 Machine Learning & Deep Learning  Engineer</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SohailAfridi98&label=Profile%20Views&color=00BFFF&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/SohailAfridi98?tab=followers"><img src="https://img.shields.io/github/followers/SohailAfridi98?logo=github&style=for-the-badge" alt="Followers" /></a>
+  <a href="mailto:sohail.afridi@example.com"><img src="https://img.shields.io/badge/Contact-Me-00BFFF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+---
+
+### 🧭 About Me
+
+I am a passionate **Data Scientist  Machine Learning & Deep learning Enthusiast**, constantly exploring how data can reveal insights and drive decisions. I enjoy building real-world models, solving data challenges, and pushing my skills in Deep Learning and AI.  
+
+On my GitHub, I share projects that reflect my learning journey — from exploratory data analysis to deploying deep models.  
+
+---
+
+### 🧰 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,pandas,numpy,matplotlib,seaborn,opencv,jupyter,git,github,docker,vscode,linux" />
+</p>
+
+---
+
+### 💼 Featured Projects
+
+| 🧩 Project | 🔍 Description | 🚀 Tech Stack |
+|-------------|----------------|----------------|
+| [**RAG-for-PDF**](https://github.com/SohailAfridi98/RAG-for-PDF) | Implemented Retrieval-Augmented Generation (RAG) pipeline to answer questions from PDF documents. | LangChain, HuggingFace, Python |
+| [**Chatbot by LangGraph**](https://github.com/SohailAfridi98/chatbot-by-langGraph) | Intelligent chatbot leveraging language graph models for context-based dialogue. | NLP, LangGraph, Transformers |
+| [**Email Spam Classifier**](https://github.com/SohailAfridi98/Email-spam-classifier) | ML-based text classifier that separates spam and non-spam emails using NLP. | Scikit-Learn, TF-IDF, NLTK |
+| [**Movies Recommender System**](https://github.com/SohailAfridi98/Movies-Recommender-System) | Content-based and collaborative filtering recommender engine. | Python, Pandas, Cosine Similarity |
+| [**Melanoma Skin Cancer Detection**](https://github.com/SohailAfridi98/melanoma-skin-cancer) | Deep CNN model to classify skin lesions from images. | Keras, TensorFlow, CNNs |
+| [**Titanic ML Project (9 Algorithms)**](https://github.com/SohailAfridi98/titanic-eda-and-9-ml-algo) | Compared 9 different algorithms for survival prediction on Titanic dataset. | Logistic Regression, SVM, RF |
+| [**Weather Prediction Model**](https://github.com/SohailAfridi98/weather_pridiction) | Forecasting weather parameters using regression & ML models. | Pandas, Scikit-Learn |
+| [**Adult Dataset - Income Prediction**](https://github.com/SohailAfridi98/adult-dataset) | Predicted income categories with feature engineering & model tuning. | Random Forest, Decision Tree |
+
+---
+
+### 📊 Data Science Workflow I Follow
+
+```mermaid
+graph TD
+A[Data Collection] --> B[Data Cleaning & Preprocessing]
+B --> C[Exploratory Data Analysis]
+C --> D[Feature Engineering]
+D --> E[Model Training & Evaluation]
+E --> F[Model Deployment]
+F --> G[Monitoring & Continuous Learning]
