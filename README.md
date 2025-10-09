@@ -20,6 +20,16 @@ On my GitHub, I share projects that reflect my learning journey — from explora
 
 ---
 
+## 🔧 Skills & Tools
+
+| Area                      | Tools & Libraries |
+|---------------------------|--------------------|
+| Programming & Data        | Python, NumPy, Pandas, SQL |
+| Machine Learning & DL     | Scikit-Learn, TensorFlow, Keras, PyTorch |
+| Data Visualization        | Matplotlib, Seaborn, Plotly |
+| Natural Language & Models | Transformers, NLP, BERT |
+| DevOps & Workflow         | Git, GitHub, Jupyter Notebook |
+
 ### 🧰 Tech Stack
 
 <p align="center">
