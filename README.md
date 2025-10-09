@@ -14,7 +14,7 @@
 
 ### 🧭 About Me
 
-I am a passionate **Data Scientist  Machine Learning & Deep learning Enthusiast**, constantly exploring how data can reveal insights and drive decisions. I enjoy building real-world models, solving data challenges, and pushing my skills in Deep Learning and AI.  
+I am a passionate **Data Scientist,  Machine Learning & Deep learning Enthusiast**, constantly exploring how data can reveal insights and drive decisions. I enjoy building real-world models, solving data challenges, and pushing my skills in Deep Learning and AI.  
 
 On my GitHub, I share projects that reflect my learning journey — from exploratory data analysis to deploying deep models.  
 
