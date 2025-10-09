@@ -56,7 +56,7 @@ On my GitHub, I share projects that reflect my learning journey — from explora
 ## 📫 Let’s Connect
 
 - 💼 [LinkedIn](#)  
-- 📧 Email: **sohail.afridi@example.com**  
+- 📧 Email: **ssafridi98@gmail.com**  
 - 🌍 Portfolio / Blog: *(if you have one — place link here)*  
 
 ---
