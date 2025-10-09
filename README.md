@@ -33,8 +33,11 @@ On my GitHub, I share projects that reflect my learning journey — from explora
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,pandas,numpy,matplotlib,seaborn,opencv,jupyter,git,github,docker,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv,git,github" />
+  <img src="https://cdn.simpleicons.org/pandas/150458" width="40" />
+  <img src="https://cdn.simpleicons.org/numpy/013243" width="40" />
 </p>
+
 
 ---
 
