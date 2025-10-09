@@ -5,9 +5,9 @@
 <h3 align="center">🚀 Data Scientist | 🤖 Machine Learning & Deep Learning  Engineer</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SohailAfridi98&label=Profile%20Views&color=00BFFF&style=for-the-badge" alt="Profile Views" />
-  <a href="https://github.com/SohailAfridi98?tab=followers"><img src="https://img.shields.io/github/followers/SohailAfridi98?logo=github&style=for-the-badge" alt="Followers" /></a>
-  <a href="mailto:sohail.afridi@example.com"><img src="https://img.shields.io/badge/Contact-Me-00BFFF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.kaggle.com/sohailafridi" target="_blank">
+    <img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle Profile" />
+  </a>
 </p>
 
 ---
@@ -55,9 +55,18 @@ On my GitHub, I share projects that reflect my learning journey — from explora
 
 ## 📫 Let’s Connect
 
-- 💼 [LinkedIn](#)  
-- 📧 Email: **ssafridi98@gmail.com**  
-- 🌍 Portfolio / Blog: *(if you have one — place link here)*  
+<p align="left">
+  <a href="mailto:ssafridi98@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-ssafridi98%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/sohail-afridi" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Sohail%20Afridi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.kaggle.com/sohailafridi" target="_blank">
+    <img src="https://img.shields.io/badge/Kaggle-Sohail%20Afridi-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  </a>
+</p> 
+
 
 ---
 
