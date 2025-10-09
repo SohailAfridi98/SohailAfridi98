@@ -53,13 +53,23 @@ On my GitHub, I share projects that reflect my learning journey — from explora
 
 ---
 
-### 📊 Data Science Workflow I Follow
+## 📫 Let’s Connect
 
-```mermaid
-graph TD
-A[Data Collection] --> B[Data Cleaning & Preprocessing]
-B --> C[Exploratory Data Analysis]
-C --> D[Feature Engineering]
-D --> E[Model Training & Evaluation]
-E --> F[Model Deployment]
-F --> G[Monitoring & Continuous Learning]
+- 💼 [LinkedIn](#)  
+- 📧 Email: **sohail.afridi@example.com**  
+- 🌍 Portfolio / Blog: *(if you have one — place link here)*  
+
+---
+
+## 📊 GitHub Stats
+
+![Sohail’s GitHub Stats](https://github-readme-stats.vercel.app/api?username=SohailAfridi98&show_icons=true&theme=radical)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SohailAfridi98&layout=compact&theme=radical)  
+
+---
+
+## ⚡ Fun Quote
+
+> “Data is the new oil — only when refined does it become valuable.”  
+
+---
